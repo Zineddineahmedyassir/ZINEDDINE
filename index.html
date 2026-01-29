@@ -12,9 +12,9 @@
   <header class="hero">
     <aside class="qrcode-zone" aria-label="QR Code vers mon site en ligne">
       <a href="https://zineddineahmedyassir.github.io/ZINEDDINE/" target="_blank" rel="noopener noreferrer" class="qrcode-link" title="Ouvrir mon site web">
-        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fzineddineahmedyassir.github.io%2FZINEDDINE%2F" alt="QR Code vers mon site web" class="qrcode-img" width="180" height="180" />
+        <div id="qrcode" class="qrcode-img"></div>
       </a>
-      <span class="qrcode-label">Mon site</span>
+      <span class="qrcode-label">Scanne pour ouvrir le site</span>
     </aside>
     <div class="hero-bg"></div>
     <div class="hero-content">
@@ -98,5 +98,15 @@
 /_/   \_\_| |_|_|  |_|_____|____/
     </pre>
   </footer>
+  <script src="https://cdn.jsdelivr.net/gh/davidshimjs/qrcodejs@gh-pages/qrcode.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function () {
+      var siteUrl = 'https://zineddineahmedyassir.github.io/ZINEDDINE/';
+      var el = document.getElementById('qrcode');
+      if (el && typeof QRCode !== 'undefined') {
+        new QRCode(el, { text: siteUrl, width: 200, height: 200 });
+      }
+    })();
+  </script>
 </body>
 </html>
