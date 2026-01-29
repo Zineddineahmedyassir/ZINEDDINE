@@ -27,7 +27,7 @@ body::before {
   z-index: 9999;
 }
 
-/* —— Hero —— */
+
 .hero {
   position: relative;
   min-height: 44vh;
@@ -36,6 +36,67 @@ body::before {
   justify-content: center;
   padding: 3rem 1.5rem;
   overflow: hidden;
+}
+
+.qrcode-zone {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: rgba(18, 15, 11, 0.85);
+  border: 1px solid rgba(212, 168, 75, 0.25);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.qrcode-link {
+  display: block;
+  line-height: 0;
+}
+
+.qrcode-img {
+  display: block;
+  width: 120px;
+  height: 120px;
+  border-radius: 4px;
+  background: #fff;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+#qrcode img,
+#qrcode canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+}
+
+.qrcode-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a7d6a;
+}
+
+@media (max-width: 580px) {
+  .qrcode-zone {
+    top: 1rem;
+    right: 1rem;
+    padding: 0.5rem;
+  }
+  .qrcode-img {
+    width: 100px;
+    height: 100px;
+  }
 }
 
 .hero-bg {
@@ -112,7 +173,7 @@ body::before {
   background: rgba(212, 168, 75, 0.06);
 }
 
-/* —— Intro band —— */
+
 .intro-band {
   padding: 2.25rem 1.5rem;
   background: linear-gradient(90deg, transparent 0%, rgba(40, 32, 24, 0.6) 20%, rgba(40, 32, 24, 0.6) 80%, transparent 100%);
@@ -136,7 +197,7 @@ body::before {
   color: #d4a84b;
 }
 
-/* —— Cards (poster-style) —— */
+
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -260,7 +321,7 @@ body::before {
   color: #a89a88;
 }
 
-/* —— Contact strip —— */
+
 .contact-strip {
   padding: 2.5rem 1.5rem;
   background: linear-gradient(180deg, rgba(40, 32, 24, 0.4) 0%, rgba(24, 20, 14, 0.6) 100%);
@@ -320,7 +381,7 @@ body::before {
   color: #d4a84b;
 }
 
-/* —— Footer —— */
+
 .site-footer {
   padding: 2rem 1.5rem 2.5rem;
   background: #080604;
